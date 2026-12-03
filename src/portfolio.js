@@ -20,9 +20,9 @@ const illustration = {
 const greeting = {
   username: "Navin",
   title: "Navin Chaudhary",
-  role: "Software Developer",
+  role: "PHP Laravel Developer",
   subTitle:
-    "I build web applications and REST APIs with PHP and Laravel. My work covers MySQL data models, authentication, order and payment workflows, and responsive interfaces in React and Blade.",
+    "I’m a backend developer based in Ahmedabad, Gujarat. I build REST APIs and Laravel applications, with hands-on experience in food delivery, digital publishing, and real estate CRM platforms.",
   resumeLink: `${process.env.PUBLIC_URL}/Resume.pdf`,
   displayGreeting: true
 };
@@ -43,54 +43,56 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What I Do",
   subTitle:
-    "From designing an API to deploying the application, I work across the backend, database, and interface.",
+    "I build and maintain backend features for web and mobile applications, from database design and API development to testing and deployment.",
   skills: [
     {
       title: "Laravel APIs",
       icon: "fas fa-server",
       description:
-        "Build REST endpoints for web and mobile apps, including order and checkout flows."
+        "Build REST APIs and CRUD modules for restaurant menus, carts, orders, and other application workflows."
     },
     {
-      title: "Database Optimization",
+      title: "Database Design & Queries",
       icon: "fas fa-database",
       description:
-        "Design schemas in MySQL and MongoDB and tune queries for common application workflows."
+        "Design schemas and handle application data in MySQL and MongoDB."
     },
     {
-      title: "React & Blade Interfaces",
+      title: "Admin Panels & Publishing",
       icon: "fas fa-code",
       description:
-        "Build responsive user interfaces with React and server-rendered views with Blade."
+        "Build and maintain MVC admin modules for menus, orders, property listings, and editorial content."
     },
     {
       title: "Authentication & Access",
       icon: "fas fa-lock",
       description:
-        "Set up sign-in, API authentication, and role-based access with Laravel Breeze, Jetstream, and Sanctum."
+        "Implement registration, sign-in, OTP verification, and role-based access for web and mobile apps."
     },
     {
       title: "Service Integrations",
       icon: "fas fa-plug",
       description:
-        "Connect payment gateways and shipping APIs to the application’s order workflow."
+        "Integrate Razorpay payments, Shiprocket shipping, Firebase push notifications, and SMTP email."
     },
     {
-      title: "Deployment & CI/CD",
+      title: "API Testing & Deployment",
       icon: "fas fa-code-branch",
       description:
-        "Use Git and CI/CD pipelines to manage releases and deploy applications."
+        "Test APIs with Postman, debug backend issues, deploy to servers, and handle Laravel jobs, queues, and cron tasks."
     }
   ],
   softwareSkills: [
     {skillName: "PHP", fontAwesomeClassname: "fab fa-php"},
     {skillName: "Laravel", fontAwesomeClassname: "fab fa-laravel"},
+    {skillName: "CodeIgniter", fontAwesomeClassname: "fas fa-fire"},
     {skillName: "HTML5", fontAwesomeClassname: "fab fa-html5"},
     {skillName: "CSS3", fontAwesomeClassname: "fab fa-css3-alt"},
     {skillName: "JavaScript", fontAwesomeClassname: "fab fa-js"},
     {skillName: "ReactJS", fontAwesomeClassname: "fab fa-react"},
     {skillName: "MySQL", fontAwesomeClassname: "fas fa-database"},
     {skillName: "MongoDB", fontAwesomeClassname: "fas fa-leaf"},
+    {skillName: "Postman", fontAwesomeClassname: "fas fa-paper-plane"},
     {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
     {skillName: "GitHub", fontAwesomeClassname: "fab fa-github"},
     {skillName: "Tailwind CSS", fontAwesomeClassname: "fas fa-paint-brush"},
@@ -110,10 +112,10 @@ const educationInfo = {
       logo: require("./assets/images/ggu.png"),
       subHeader: "Master of Computer Applications (MCA)",
       duration: "2023 - 2025",
-      desc: "Focused on advanced software development, database management, and full-stack web technologies.",
+      desc: "CGPA: 8.88/10",
       descBullets: [
-        "Specialized in web application development using PHP Laravel and React.js",
-        "Worked on real-world academic projects involving RESTful API integration"
+        "Web development, database management, MySQL, and PHP",
+        "Software engineering, computer networking, and Android development"
       ]
     }
   ]
@@ -134,32 +136,25 @@ const techStack = {
 // Work experience section
 
 const workExperiences = {
-  display: false, //Set it to true to show workExperiences Section
+  display: true,
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
+      role: "Laravel Developer",
+      company: "Global Garner / GG Consultancy Services",
+      date: "February 2026–Present",
+      desc: "Build Laravel and MySQL APIs for a restaurant and food delivery platform, covering menus, carts, orders, and users. Integrate payment, shipping, email, and OTP services, and handle API testing and server deployments."
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Laravel Developer Intern",
+      company: "Global Garner / GG Consultancy Services",
+      date: "August 2025–January 2026",
+      desc: "Developed Laravel REST APIs and CRUD modules, worked on authentication and third-party integrations, and tested endpoints with Postman."
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "PHP / Laravel Developer Intern",
+      company: "Excelsior Technologies",
+      date: "February–July 2025",
+      desc: "Built Laravel APIs and MySQL-backed modules, implemented user registration and login, and resolved backend issues during frontend integration."
     }
   ]
 };
@@ -175,34 +170,26 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  title: "Selected Projects",
+  subtitle: "Backend work across food delivery, digital publishing, and property management.",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
-      ]
+      projectName: "JAGODS",
+      stack: "Laravel · MySQL · Razorpay · Shiprocket",
+      projectDesc: "Built admin and restaurant-owner panels, plus customer APIs for menus, carts, and orders. Integrated Razorpay payments, Shiprocket shipping, and Firebase push notifications."
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://nextu.se/"
-        }
-      ]
+      projectName: "LocalPulse",
+      stack: "CodeIgniter · MySQL · REST APIs",
+      projectDesc: "Developed mobile APIs and maintained admin modules for publishing news, managing categories, and managing users on a content publishing platform."
+    },
+    {
+      projectName: "Real Estate Management & CRM",
+      stack: "Laravel · MongoDB · REST APIs",
+      projectDesc: "Built a Laravel admin panel and listing APIs for property projects and units. Implemented enquiry, booking, and CRM workflows for leads, follow-ups, and booking status."
     }
   ],
-  display: false // Set false to hide this section, defaults to true
+  display: true
 };
 
 // Achievement Section
@@ -336,9 +323,9 @@ const resumeSection = {
 
 const contactInfo = {
   title: "Contact Me",
-  headline: "Let’s talk about your project.",
+  headline: "Let’s talk about backend development.",
   subtitle:
-    "Reach out about Laravel development, API integrations, or backend improvements. If you’re hiring or looking to collaborate, share a little about the role or project.",
+    "Have a PHP or Laravel role or a project that needs APIs, payments, or backend support? Email me with a short overview, or connect with me on LinkedIn.",
   number: "+91-9313404276",
   email_address: "nc13760@gmail.com"
 };

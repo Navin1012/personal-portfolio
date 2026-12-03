@@ -6,6 +6,7 @@ import {
   workExperiences,
   skillsSection,
   openSource,
+  bigProjects,
   blogSection,
   talkSection,
   achievementSection,
@@ -15,7 +16,8 @@ import {
 const links = [
   [true, "page-top", "Home"],
   [skillsSection.display, "skills", "Skills"],
-  [workExperiences.display, "experience", "Work Experiences"],
+  [workExperiences.display, "experience", "Experience"],
+  [bigProjects.display, "projects", "Projects"],
   [openSource.display, "opensource", "Open Source"],
   [achievementSection.display, "achievements", "Achievements"],
   [blogSection.display, "blogs", "Blogs"],

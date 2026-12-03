@@ -1,42 +1,32 @@
-import React, {useContext} from "react";
-import "./WorkExperience.scss";
-import ExperienceCard from "../../components/experienceCard/ExperienceCard";
+import React from "react";
 import {workExperiences} from "../../portfolio";
-import {Fade} from "react-reveal";
-import StyleContext from "../../contexts/StyleContext";
 
 export default function WorkExperience() {
-  const {isDark} = useContext(StyleContext);
-  if (workExperiences.display) {
-    return (
-      <div id="experience">
-        <Fade bottom duration={1000} distance="20px">
-          <div className="experience-container" id="workExperience">
-            <div>
-              <h1 className="experience-heading">Experiences</h1>
-              <div className="experience-cards-div">
-                {workExperiences.experience.map((card, i) => {
-                  return (
-                    <ExperienceCard
-                      key={i}
-                      isDark={isDark}
-                      cardInfo={{
-                        company: card.company,
-                        desc: card.desc,
-                        date: card.date,
-                        companylogo: card.companylogo,
-                        role: card.role,
-                        descBullets: card.descBullets
-                      }}
-                    />
-                  );
-                })}
+  if (!workExperiences.display) return null;
+
+  return (
+    <section
+      className="portfolio-section"
+      id="experience"
+      tabIndex={-1}
+      aria-labelledby="experience-title"
+    >
+      <div className="frame">
+        <div data-reveal>
+          <h2 id="experience-title">Work Experience</h2>
+        </div>
+        <ul className="card-grid capability-grid" data-reveal-group>
+          {workExperiences.experience.map(({role, company, date, desc}) => (
+            <li className="panel capability detail-card" key={company + date} data-reveal>
+              <div>
+                <h3>{role}</h3>
+                <p><strong>{company + " · " + date}</strong></p>
+                <p>{desc}</p>
               </div>
-            </div>
-          </div>
-        </Fade>
+            </li>
+          ))}
+        </ul>
       </div>
-    );
-  }
-  return null;
+    </section>
+  );
 }

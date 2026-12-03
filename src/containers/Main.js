@@ -6,16 +6,16 @@ import StackProgress from "./skillProgress/skillProgress";
 import Blogs from "./blogs/Blogs";
 import Footer from "../components/footer/Footer";
 import Education from "./education/Education";
+import WorkExperience from "./workExperience/WorkExperience";
+import StartupProject from "./StartupProjects/StartupProject";
 import Profile from "./profile/Profile";
 import {StyleProvider} from "../contexts/StyleContext";
 import {
   achievementSection,
-  bigProjects,
   openSource,
   podcastSection,
   talkSection,
-  twitterDetails,
-  workExperiences
+  twitterDetails
 } from "../portfolio";
 import "../components/dotGrid/DotGrid.css";
 import useDeferredEffect, {
@@ -28,13 +28,7 @@ import "../Effects.scss";
 const DotGrid = lazyOptionalEffect(() =>
   import("../components/dotGrid/DotGrid")
 );
-const WorkExperience = lazyOptionalEffect(() =>
-  import("./workExperience/WorkExperience")
-);
 const Projects = lazyOptionalEffect(() => import("./projects/Projects"));
-const StartupProject = lazyOptionalEffect(() =>
-  import("./StartupProjects/StartupProject")
-);
 const Achievement = lazyOptionalEffect(() =>
   import("./achievement/Achievement")
 );
@@ -148,11 +142,11 @@ const Main = () => {
           <Greeting />
           <Skills />
           <StackProgress />
+          <WorkExperience />
+          <StartupProject />
           <Education />
           <Suspense fallback={null}>
-            {workExperiences.display && <WorkExperience />}
             {openSource.display && <Projects />}
-            {bigProjects.display && <StartupProject />}
             {achievementSection.display && <Achievement />}
           </Suspense>
           <Blogs />

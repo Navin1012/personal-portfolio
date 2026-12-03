@@ -5,7 +5,7 @@ import PortfolioLanyard from "../../components/lanyard/PortfolioLanyard";
 import HeroName from "./HeroName";
 import "./HeroEffects.scss";
 
-const technologies = ["Laravel", "PHP", "MySQL", "React", "JavaScript"];
+const technologies = ["Laravel", "PHP", "MySQL", "MongoDB", "REST APIs"];
 
 export default function Greeting() {
   if (!greeting.displayGreeting) return null;
